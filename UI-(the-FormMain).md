@@ -1,38 +1,36 @@
-# UI
+# Elements
 
-## Elements
-
-### `searchbox`
+## `searchbox`
 
 *Type: `TextBox`*
 
 The text input field for searching symbols by name.
 
-### `listBox`
+## `listBox`
 
 *Type: `ListBox`*
 
 The listBox where all available symbols get listed up.
 
-### `cbCategory`
+## `cbCategory`
 
 *Type: `ComboBox`*
 
 The box where you can select the categorie of symbols you want to list up.
 
-### `lblCategory`
+## `lblCategory`
 
 *Type: `Label`*
 
 The label for `cbCategory`
 
-### `lblSign`
+## `lblSign`
 
 *Type: `Label`*
 
 A label for showing the selected symbol a bit larger.
 
-### `btnQuit`
+## `btnQuit`
 
 *Type: `Button`*
 
