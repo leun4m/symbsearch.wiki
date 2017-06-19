@@ -145,7 +145,7 @@ Shows FormMain.
 ## `KeyControl()`
 
 ```cs
-private void KeyControl(KeyEventArgs e)
+private void KeyControl(Keys e)
 ```
 
 The eventHandler for key-actions.
