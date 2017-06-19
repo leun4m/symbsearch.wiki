@@ -6,7 +6,7 @@
 private void btnQuit_Click(object sender, EventArgs e)
 ```
 
-Reacts when user clicks on btnQuit.
+Reacts when user clicks on [[btnQuit|FormMain-UI#btnquit]].
 
 Quits the application.
 
@@ -17,9 +17,9 @@ Quits the application.
 private void listBox_SelectedIndexChanged(object sender, EventArgs e)
 ```
 
-Reacts when the user selects another element of listBox.
+Reacts when the user selects another element of [[listBox|FormMain-UI#listbox]].
 
-Changes the `Text` property of lblSign.
+Changes the `Text` property of [[lblSign|FormMain-UI#lblsign]].
 
 ## `cbCategory_SelectedIndexChanged()`
 
@@ -38,7 +38,7 @@ Applies filter on list.
 private void searchbox_TextChanged(object sender, EventArgs e)
 ```
 
-Reacts when the user types in / changes the text in searchbox.
+Reacts when the user types in / changes the text in [[searchbox|FormMain-UI#searchbox]].
 
 Applies filter on list.
 
@@ -68,7 +68,7 @@ Unregisters the global shortcut.
 private void listBox_KeyDown(object sender, KeyEventArgs e)
 ```    
 
-Reacts when the user presses a key on the listBox.
+Reacts when the user presses a key on the [[listBox|FormMain-UI#listbox]].
 
 Calls KeyControl() with the given key to decide on the following action.
 
@@ -78,6 +78,6 @@ Calls KeyControl() with the given key to decide on the following action.
 private void searchbox_KeyDown(object sender, KeyEventArgs e)
 ```    
 
-Reacts when the user presses a key on the searchbox.
+Reacts when the user presses a key on the [[searchbox|FormMain-UI#searchbox]].
 
 Calls KeyControl() with the given key to decide on the following action.
