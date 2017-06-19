@@ -32,6 +32,14 @@ private List<Symb> symbols
 
 The list of Symbs which are parsed from the symbols.xml.
 
+## `databaseVersion`
+
+```cs
+private short databaseVersion
+```
+
+The version of the database (symbols.xml).
+
 # Methods
 
 ## `FormMain()`
