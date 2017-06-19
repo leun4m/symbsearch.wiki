@@ -76,7 +76,7 @@ Adds automaticaly an "all"
 private void ShowCats(List<string> cats)
 ```
 
-Adds the given `cats` to [cbCategory].
+Adds the given `cats` to [[cbCategory|FormMain-UI#cbcategory]].
 
 ## `RemoveDoubles()`
 
