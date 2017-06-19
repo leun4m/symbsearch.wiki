@@ -1,16 +1,36 @@
 # Attributes
 
-## `const int MOD_ALT`
+## `MOD_ALT`
+
+```cs
+const int MOD_ALT
+```
 
 Stores the hex value of the modifier key `[Alt]`.
 
-## `const int MOD_CONTROL`
+## `MOD_CONTROL`
+
+```cs
+const int MOD_CONTROL
+```
 
 Stores the hex value of the modifier key `[Ctrl]`.
 
-## `const int MOD_SHIFT`
+## `MOD_SHIFT`
+
+```cs
+const int MOD_SHIFT
+```
 
 Stores the hex value of the modifier key `[⇧]` (Shift).
+
+## `symbols`
+
+```cs
+private List<Symb> symbols
+```
+
+The list of Symbs which are parsed from the symbols.xml.
 
 # Methods
 
