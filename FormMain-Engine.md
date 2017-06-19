@@ -147,5 +147,5 @@ private void ChooseSymb()
 Copies the selected symbol to clipboard and minimzies the form.
 
 
-[cbCategory]: (https://github.com/leun4m/symbsearch/wiki/UI-FormMain#cbcategory)
-[listBox]: (https://github.com/leun4m/symbsearch/wiki/UI-FormMain#listbox)
+[cbCategory]: (https://github.com/leun4m/symbsearch/wiki/FormMain-UI#cbcategory)
+[listBox]: (https://github.com/leun4m/symbsearch/wiki/FormMain-UI#listbox)
