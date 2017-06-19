@@ -2,11 +2,11 @@ The class `Symb` is not very complex:
 
 # Attributes
 
-They are all public for simplicity (Probably not the be best programming style, but who cares ... ;) ) 
+They are all public for simplicity (Probably not the be best programming style, but who cares ... ;) )
 
 In **( )** are examples of the set:
 
-*δ - delta - greek*
+*δ - delta - Greek*
 
 ## `public string name`
 
@@ -18,4 +18,4 @@ The really symbol the user is looking for (**δ**).
 
 ## `public string cat`
 
-The category the symbol belongs to (**greek**)
+The category the symbol belongs to (**Greek**)
