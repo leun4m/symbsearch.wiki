@@ -46,11 +46,15 @@ private List<Symb> MakeList()
 
 Reads and parses symbols.xml.
 
-*Returns* the list of Symbs from symbols.xml
+*Returns* the list of Symbs from symbols.xml.
 
-## `private void ShowList()`
+## `ShowList()`
 
-Adds the given list to [listBox].
+```cs
+private void ShowList()
+```
+
+Adds the given list to [[listBox|FormMain-UI#listbox]].
 
 ## `DeleteList()`
 
@@ -58,7 +62,7 @@ Adds the given list to [listBox].
 private void DeleteList()
 ```
 
-Removes all elements of [listBox].
+Removes all elements of [[listBox|FormMain-UI#listbox]].
 
 ## `GetCats()`
 
@@ -145,7 +149,3 @@ private void ChooseSymb()
 ```
 
 Copies the selected symbol to clipboard and minimzies the form.
-
-
-[cbCategory]: (https://github.com/leun4m/symbsearch/wiki/FormMain-UI#cbcategory)
-[listBox]: (https://github.com/leun4m/symbsearch/wiki/FormMain-UI#listbox)
